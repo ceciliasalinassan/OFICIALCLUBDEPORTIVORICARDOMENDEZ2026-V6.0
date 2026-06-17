@@ -1,0 +1,89 @@
+{
+  "revision_inicial": {
+    "archivo": "cd_ricardo_mendez_FIX_DIRECTIVA_PUBLICA(1).zip",
+    "cantidad_archivos": 84,
+    "faltantes_principales": [],
+    "directivaPublicSection_index": true,
+    "fix_directiva_js": true,
+    "directiva_css": true,
+    "musica": true,
+    "reloj_fecha": true,
+    "cuenta_regresiva_oculta": true,
+    "mobile_css": true,
+    "js_check": {
+      "app.js": {
+        "ok": true,
+        "error": ""
+      },
+      "admin.js": {
+        "ok": true,
+        "error": ""
+      }
+    },
+    "missing_refs": {
+      "index.html": [],
+      "admin.html": [],
+      "admin/index.html": [],
+      "admin-simple.html": []
+    },
+    "directiva_terms": {
+      "directors": {
+        "app_count": 35,
+        "admin_count": 9,
+        "html_count": 3
+      },
+      "directiva": {
+        "app_count": 67,
+        "admin_count": 0,
+        "html_count": 4
+      },
+      "board": {
+        "app_count": 3,
+        "admin_count": 0,
+        "html_count": 0
+      },
+      "dirigentes": {
+        "app_count": 4,
+        "admin_count": 0,
+        "html_count": 0
+      },
+      "cargo": {
+        "app_count": 2,
+        "admin_count": 0,
+        "html_count": 1
+      },
+      "nombre": {
+        "app_count": 4,
+        "admin_count": 0,
+        "html_count": 4
+      }
+    }
+  },
+  "revision_final": {
+    "js": {
+      "app.js": {
+        "ok": true,
+        "error": ""
+      },
+      "admin.js": {
+        "ok": true,
+        "error": ""
+      }
+    },
+    "markers": {
+      "section_index": true,
+      "original_fix": true,
+      "reinforced_fix": true,
+      "css_reinforced": true,
+      "calls_initSB": true,
+      "supports_directiva_object": true,
+      "supports_loose_fields": true
+    },
+    "missing_refs": {
+      "index.html": [],
+      "admin.html": [],
+      "admin/index.html": [],
+      "admin-simple.html": []
+    }
+  }
+}

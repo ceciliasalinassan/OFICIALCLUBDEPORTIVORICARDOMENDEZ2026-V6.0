@@ -1,0 +1,33 @@
+REVISIÓN PROFUNDA FINAL - CLUB DEPORTIVO RICARDO MÉNDEZ
+Fecha: 2026-06-17 14:56
+
+ZIP revisado:
+cd_ricardo_mendez_FINAL_REFORZADO(1).zip
+
+RESULTADO TÉCNICO:
+- Archivos revisados: 76
+- JavaScript app.js: OK
+- JavaScript admin.js: OK
+- Rutas locales: OK
+- Separación Puntajes/Resultados: REFORZADA
+- Tabla acumulada: GENERAL DE TODOS LOS CLUBES
+- Admin: botón “Ejecutar limpieza profunda final” agregado
+- Auspiciadores duplicados: filtrados
+- Datos mal cargados en results: filtrados en público y eliminables desde Supabase
+- Modo imágenes de puntajes: NO detectado
+
+CAMBIOS APLICADOS:
+1. Bloqueo de tablas de posiciones dentro de Resultados.
+2. Limpieza automática de Results en navegador y Supabase.
+3. Interceptor de pushCloud/saveAll para no subir Puntajes a results.
+4. Tabla acumulada general de todos los clubes.
+5. Filtro de auspiciadores duplicados.
+6. Refuerzo visual móvil y logos.
+7. Botón Admin: Ejecutar limpieza profunda final.
+
+USO RECOMENDADO DESPUÉS DE SUBIR A VERCEL:
+1. Entrar al Admin.
+2. Ir a Herramientas finales o Backup.
+3. Presionar “Ejecutar limpieza profunda final”.
+4. Luego presionar “Guardar todo en Supabase” si aparece.
+5. Revisar web pública en incógnito y celular.

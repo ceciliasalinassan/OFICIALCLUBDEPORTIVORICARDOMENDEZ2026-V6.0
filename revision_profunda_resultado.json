@@ -1,0 +1,56 @@
+{
+  "source_zip": "/mnt/data/cd_ricardo_mendez_FINAL_REFORZADO(1).zip",
+  "file_count": 76,
+  "required_missing": [],
+  "js_results_before": {
+    "app.js": {
+      "ok": true,
+      "error": ""
+    },
+    "admin.js": {
+      "ok": true,
+      "error": ""
+    }
+  },
+  "missing_refs_before": {
+    "index.html": [],
+    "admin.html": [],
+    "admin/index.html": [],
+    "admin-simple.html": []
+  },
+  "diagnostics": {
+    "has_results_table_calls": true,
+    "has_standings_table_calls": true,
+    "has_accumulated": true,
+    "has_pushCloud": true,
+    "has_replaceTable": true,
+    "excel_importer_mentions_results_summary": true,
+    "standing_images_mode_present": false,
+    "final_reforzado_present": true
+  },
+  "js_results_after": {
+    "app.js": {
+      "ok": true,
+      "error": ""
+    },
+    "admin.js": {
+      "ok": true,
+      "error": ""
+    }
+  },
+  "missing_refs_after": {
+    "index.html": [],
+    "admin.html": [],
+    "admin/index.html": [],
+    "admin-simple.html": []
+  },
+  "final_checks": {
+    "deep_public_patch": true,
+    "deep_admin_patch": true,
+    "admin_button": true,
+    "accumulated_all_clubs": true,
+    "no_standing_images_mode": true,
+    "js_ok": true,
+    "refs_ok": true
+  }
+}

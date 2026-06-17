@@ -1,0 +1,1 @@
+Correcciones: Historia principal al inicio; Noticias compactas; Móvil sin corte con menú inferior y tablas con scroll interno.

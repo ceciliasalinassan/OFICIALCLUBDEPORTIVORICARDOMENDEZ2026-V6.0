@@ -1,0 +1,1 @@
+Corrección: la Directiva cargada en Admin ahora se muestra en la web pública. Lee directors, directiva, board, dirigentes y también consulta Supabase si local está vacío.

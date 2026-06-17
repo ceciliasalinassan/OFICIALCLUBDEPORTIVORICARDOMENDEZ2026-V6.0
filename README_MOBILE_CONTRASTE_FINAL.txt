@@ -1,0 +1,1 @@
+Mejora final: móvil sin cortes, menú inferior, contenido 100%, tablas con scroll interno, logos ajustados y letras celestes cambiadas a azul oscuro legible.

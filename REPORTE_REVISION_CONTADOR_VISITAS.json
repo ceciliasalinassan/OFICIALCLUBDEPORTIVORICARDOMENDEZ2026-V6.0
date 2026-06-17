@@ -1,0 +1,55 @@
+{
+  "zip": "cd_ricardo_mendez_CONTADOR_VISITAS(1).zip",
+  "fecha_revision": "2026-06-17 18:12",
+  "cantidad_archivos": 89,
+  "principales_ok": true,
+  "contador_html": true,
+  "contador_js": true,
+  "contador_css": true,
+  "sql_visitas": true,
+  "musica_audio": true,
+  "musica_boton": true,
+  "reloj_fecha": true,
+  "modo_tv_html_eliminado": true,
+  "modo_tv_css_oculto": true,
+  "historia_principal": true,
+  "directiva_publica": true,
+  "mobile_reforzado": true,
+  "contraste_azul": true,
+  "js_results": {
+    "app.js": {
+      "ok": true,
+      "error": ""
+    },
+    "admin.js": {
+      "ok": true,
+      "error": ""
+    }
+  },
+  "missing_refs": {
+    "index.html": [],
+    "admin.html": [],
+    "admin/index.html": [],
+    "admin-simple.html": []
+  },
+  "counts": {
+    "topMusicPlayer_index": 1,
+    "visitorCounterTop_index": 1,
+    "topDateClock_index": 1,
+    "historyPrincipalSection_index": 1,
+    "directivaPublicGrid_index": 1,
+    "tvModeSection_total": 2,
+    "openTvMode_total": 3
+  },
+  "final_js": {
+    "app.js": {
+      "ok": true,
+      "error": ""
+    },
+    "admin.js": {
+      "ok": true,
+      "error": ""
+    }
+  },
+  "cambios_refuerzo": true
+}

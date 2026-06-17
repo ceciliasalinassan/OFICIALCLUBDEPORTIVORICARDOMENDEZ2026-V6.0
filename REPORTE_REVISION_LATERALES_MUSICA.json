@@ -1,0 +1,64 @@
+{
+  "revision_inicial": {
+    "archivo_revisado": "cd_ricardo_mendez_FIX_LATERALES_MUSICA(1).zip",
+    "fecha_revision": "2026-06-17 18:41",
+    "cantidad_archivos": 94,
+    "principales": {
+      "index.html": true,
+      "admin.html": true,
+      "app.js": true,
+      "admin.js": true,
+      "styles.css": true,
+      "vercel.json": true
+    },
+    "botones_laterales_html": true,
+    "botones_laterales_js": true,
+    "botones_laterales_css": true,
+    "musica_html": true,
+    "musica_js": true,
+    "mp3_assets": true,
+    "mp3_root": false,
+    "mp3_size_assets": 6093549,
+    "redes": true,
+    "contador": true,
+    "reloj": true,
+    "mp3_header": "494433040000000000235453",
+    "mp3_header_ok_probable": true,
+    "js_initial": {
+      "app.js": {
+        "ok": true,
+        "error": ""
+      },
+      "admin.js": {
+        "ok": true,
+        "error": ""
+      }
+    },
+    "missing_refs_initial": {
+      "index.html": [],
+      "admin.html": [],
+      "admin/index.html": [],
+      "admin-simple.html": []
+    }
+  },
+  "revision_final": {
+    "revisado_desde": "cd_ricardo_mendez_FIX_LATERALES_MUSICA(1).zip",
+    "app_js_ok": true,
+    "admin_js_ok": true,
+    "botones_laterales_html": true,
+    "botones_laterales_js": true,
+    "botones_laterales_css": true,
+    "top_music_html": true,
+    "top_music_js_multiruta": true,
+    "mp3_assets": true,
+    "mp3_audio_folder": true,
+    "mp3_root": true,
+    "mp3_size": 6093549,
+    "missing_refs_final": {
+      "index.html": [],
+      "admin.html": [],
+      "admin/index.html": [],
+      "admin-simple.html": []
+    }
+  }
+}

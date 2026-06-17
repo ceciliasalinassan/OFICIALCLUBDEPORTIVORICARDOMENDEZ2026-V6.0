@@ -1,0 +1,1 @@
+Se eliminó/ocultó la cuenta regresiva y se agregó reloj 24 horas con fecha actual en la parte superior de la página.

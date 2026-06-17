@@ -1,0 +1,1 @@
+Mejoras 8 puntos aplicadas y JS validado.

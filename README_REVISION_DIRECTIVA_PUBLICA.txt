@@ -1,0 +1,1 @@
+Revisión realizada. Se reforzó Directiva pública: ahora soporta directors/directiva/board/dirigentes como array u objeto, campos sueltos Presidente/Secretario/Tesorero, llama initSB antes de leer Supabase y renderiza después de pullCloud/renderPublic.

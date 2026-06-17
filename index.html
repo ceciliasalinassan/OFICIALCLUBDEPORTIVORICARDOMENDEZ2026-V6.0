@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Club Deportivo Ricardo Méndez</title>
+<meta name="description" content="Sitio oficial Club Deportivo Ricardo Méndez San Carlos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=compacto-final-visual">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<meta name="theme-color" content="#02050c">
+<meta property="og:title" content="Club Deportivo Ricardo Méndez">
+<meta property="og:description" content="Sitio oficial del Club Deportivo Ricardo Méndez de San Carlos.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="logo_ricardo_mendez.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@500;600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="ref-pro">
+
+<div id="rmSideButtons" class="rm-side-buttons" aria-label="Navegación rápida">
+  <a href="#historyPrincipalSection" title="Historia">🏠</a>
+  <a href="#presidentsHistorySection" title="Presidentes">👥</a>
+  <a href="#directivaPublicSection" title="Directiva">🛡️</a>
+  <a href="#fixture" title="Fixture">📅</a>
+  <a href="#standings" title="Posiciones">📊</a>
+  <a href="#seriesRankingSection" title="Ranking">🏆</a>
+  <a href="#memberSection" title="Hazte Socio">🤝</a>
+  <a href="#sponsorsBottomSection" title="Auspiciadores">⭐</a>
+  <a href="admin.html" title="Admin">⚙️</a>
+</div>
+
+
+<div id="topMusicPlayer" class="top-music-player">
+  <button id="musicToggleBtn" type="button" aria-label="Reproducir himno Ricardo Méndez">
+    <span id="musicIcon">▶</span>
+    <strong>Himno RM</strong>
+  </button>
+  <input id="musicVolume" type="range" min="0" max="1" step="0.05" value="0.80" aria-label="Volumen música">
+  <audio id="clubMusicAudio" preload="auto" loop playsinline controlslist="nodownload">
+    <source src="./assets/himno-rimen.mp3" type="audio/mpeg">
+    <source src="assets/himno-rimen.mp3" type="audio/mpeg">
+    <source src="./assets/audio/himno-rimen.mp3" type="audio/mpeg">
+    <source src="./himno-rimen.mp3" type="audio/mpeg">
+  </audio>
+</div>
+
+
+
+
+
+
+
+
+
+
+<div id="topSocialButtons" class="top-social-buttons">
+  <a id="facebookBtnTop" href="https://www.facebook.com/ricardomendezsancarlos" target="_blank" rel="noopener" aria-label="Facebook Club Deportivo Ricardo Méndez">f</a>
+  <a id="instagramBtnTop" href="https://www.instagram.com/cd_ricardomendez_sancarlos" target="_blank" rel="noopener" aria-label="Instagram Club Deportivo Ricardo Méndez">◎</a>
+</div>
+
+
+
+<div id="visitorCounterTop" class="visitor-counter-top">
+  <span>👁️</span>
+  <div>
+    <strong id="visitorCounterNumber">0</strong>
+    <small>Visitas</small>
+  </div>
+</div>
+
+
+
+
+
+
+
+<div id="topDateClock" class="top-date-clock">
+  <div class="clock-icon">🕒</div>
+  <div>
+    <strong id="siteClock24">00:00:00</strong>
+    <span id="siteDateText">Fecha actual</span>
+  </div>
+</div>
+
+
+
+
+</section>
+
+  
+
+<section id="directivaPublicSection" class="section directiva-public-section">
+  <div class="section-head">
+    <h2>Directiva Actual</h2>
+    <p>Dirigentes del Club Deportivo Ricardo Méndez</p>
+  </div>
+  <div id="directivaPublicGrid" class="directiva-public-grid"></div>
+</section>
+
+<div class="social-top">
+    <a class="wa" target="_blank" href="https://wa.me/56994413797">☎</a>
+    <a class="ig" target="_blank" href="https://www.instagram.com/cd_ricardomendez_sancarlos">◎</a>
+    <a class="fb" target="_blank" href="https://www.facebook.com/RICARDOMENDEZSANCARLOS">f</a>
+  </div>
+
+  
+<section id="clubSummarySection" class="section club-summary-section">
+  <div class="club-summary-grid">
+    <article><span>Fundación</span><strong id="summaryFoundation">12/08/1932</strong></article>
+    <article><span>Aniversario</span><strong id="summaryAnniversary">12/08</strong></article>
+    <article><span>Series</span><strong id="summarySeries">12</strong></article>
+    <article><span>Socios</span><strong id="summaryMembers">0</strong></article>
+    <article><span id="summaryChampionshipLabel">Campeonato</span><strong id="summaryChampionships">Editable</strong></article>
+  </div>
+</section>
+
+<section class="sponsor-ticker-section">
+    <div class="ticker-title">★ Auspiciadores oficiales ★</div>
+    <div class="ticker-shell">
+      <button type="button">‹</button>
+      <div id="sponsorTicker" class="sponsor-ticker"></div>
+      <button type="button">›</button>
+    </div>
+  </section>
+
+  <section id="inicio" class="hero">
+    <div class="hero-copy">
+      <div class="club-label">Club deportivo</div>
+      <h1>RICARDO MÉNDEZ</h1>
+      <h2>Más que un club, una familia.</h2>
+      <p id="homeIntro">Sitio oficial del Club Deportivo Ricardo Méndez de San Carlos. Noticias, socios, fixture, resultados, fotos, videos, auspiciadores e historia institucional.</p>
+      <div class="hero-actions">
+        <a class="btn gold" href="#resultados">🏆 Últimos resultados</a>
+        <a class="btn blue" href="https://wa.me/56994413797?text=Hola,%20quiero%20solicitar%20ser%20socio%20del%20Club%20Ricardo%20Méndez" target="_blank">👥 Hazte socio</a>
+      </div>
+    </div>
+
+    <div class="center-emblem">
+      <div class="emblem-ring"></div>
+      <img src="logo_ricardo_mendez.png" alt="Escudo Ricardo Méndez">
+    </div>
+
+    <aside id="nextMatchCard" class="match-card"></aside>
+  </section>
+
+  <section id="socios" class="metrics" id2="metrics">
+    <div id="metrics" class="metrics-inner"></div>
+  </section>
+
+  <section class="dual-home">
+    <div class="home-panel">
+      <div class="panel-head"><h3>Últimas noticias</h3><a href="#noticias">Ver todas</a></div>
+      <div id="homeNewsPreview" class="home-preview"></div>
+    </div>
+    <div class="home-panel">
+      <div class="panel-head"><h3>Galería destacada</h3><a href="#galeria">Ver más</a></div>
+      <div id="homeGalleryPreview" class="gallery-preview-mini"></div>
+    </div>
+  </section>
+
+  
+<section id="socios-formulario" class="section socios-form-section">
+  <div class="section-head"><h2>Solicitud de socio</h2><p>Completa tus datos para sumarte al Club Deportivo Ricardo Méndez.</p></div>
+  <form id="socioForm" class="socio-form">
+    <input id="socioNombre" placeholder="Nombre completo" required>
+    <input id="socioRut" placeholder="RUT">
+    <input id="socioTelefono" placeholder="Teléfono / WhatsApp" required>
+    <input id="socioCorreo" placeholder="Correo">
+    <select id="socioSerie"><option>Socio general</option><option>Serie adulta</option><option>Serie infantil</option><option>Serie femenina</option><option>Directiva</option></select>
+    <button type="submit">Enviar solicitud</button>
+  </form>
+</section>
+
+<section id="auspiciadores" class="section">
+    <div class="section-head"><h2>Auspiciadores oficiales</h2><p>Empresas y emprendimientos que apoyan al club.</p></div>
+    <div id="sponsorsGrid" class="sponsors-grid"></div>
+  </section>
+
+  <section id="resultados" class="section"><div class="section-head"><h2>Últimos resultados</h2><p>Resumen deportivo del club.</p></div><div id="resultsGrid" class="cards-grid"></div></section>
+  <section id="fixture" class="section"><div class="section-head"><h2>Fixture del club</h2><p>Imagen única por fecha.</p></div><div id="fixtureGrid" class="fixture-grid"></div></section>
+  <section id="posiciones" class="section"><div class="section-head"><h2>Tablas de posiciones - Fecha 7</h2><select id="serieSelect"></select></div><div class="table-wrap"><table><thead><tr><th>Pos</th><th>Equipo</th><th>J</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th><th>PTS</th></tr></thead><tbody id="standingsRows"></tbody></table></div></section>
+  <section id="ranking" class="section"><div class="section-head"><h2>Tabla acumulada</h2><p>Puntos generales por club.</p></div><div class="table-wrap"><table><thead><tr><th>Pos</th><th>Equipo</th><th>J</th><th>PTS</th><th>DG</th></tr></thead><tbody id="cumulativeRows"></tbody></table></div></section>
+  <section id="noticias" class="section"><div class="section-head"><h2>Noticias</h2><p>Información oficial.</p></div><div id="newsGrid" class="news-grid"></div></section>
+  <section id="galeria" class="section"><div class="section-head"><h2>Fotos y videos</h2><p>Galería institucional.</p></div><div id="galleryGrid" class="gallery-grid"></div></section>
+  <section id="historia" class="section story"><div id="historyBox"></div></section>
+  <section id="presidentes" class="section"><div class="section-head"><h2>Galería de presidentes</h2><p>Historia dirigencial del club.</p></div><div id="presidentsGrid" class="presidents-grid"></div></section>
+
+  <footer class="footer">
+    <div>Pasión · Respeto · Unión · Trabajo · Familia</div>
+    <small>Club Deportivo Ricardo Méndez · San Carlos, Región de Ñuble, Chile</small>
+  </footer>
+
+<section id="seriesRankingSection" class="section series-ranking-section">
+  <div class="section-head"><h2>Ranking de Series por Puntaje</h2><p>Mejores campañas del club por serie</p></div>
+  <div class="table-wrap"><table class="premium-table"><thead><tr><th>#</th><th>Serie</th><th>Posición</th><th>PJ</th><th>PTS</th><th>DG</th></tr></thead><tbody id="seriesRankingRows"></tbody></table></div>
+</section>
+<section id="sponsorsBottomSection" class="section sponsors-bottom-section">
+  <div class="section-head"><h2>Auspiciadores Oficiales</h2><p>Gracias por apoyar al Club Deportivo Ricardo Méndez</p></div>
+  <div id="sponsorsBottomGrid" class="sponsors-grid"></div>
+</section>
+
+<div id="anniversaryBox" class="anniversary-box"><span>ANIVERSARIO</span><strong id="anniversaryDateText">12/08</strong><em id="anniversaryYearsText">Desde 1932</em></div>
+
+
+
+<section id="advancedRankingSection" class="section advanced-ranking-section">
+  <div class="section-head"><h2>Ranking General Automático</h2><p>Indicadores deportivos del club</p></div>
+  <div id="advancedRankingGrid" class="advanced-ranking-grid"></div>
+</section>
+
+<section id="championshipsSection" class="section championships-section">
+  <div class="section-head"><h2>Historial de Campeonatos</h2><p>Palmarés e hitos deportivos</p></div>
+  <div id="championshipsTimeline" class="timeline-grid"></div>
+</section>
+
+<section id="presidentsHistorySection" class="section presidents-history-section">
+  <div class="section-head"><h2>Presidentes Históricos</h2><p>Personas que han guiado la institución</p></div>
+  <div id="presidentsHistoryGrid" class="presidents-grid"></div>
+</section>
+
+<section id="memberSection" class="section member-section">
+  <div class="section-head"><h2>Hazte Socio</h2><p>Únete a la familia Ricardo Méndez</p></div>
+  <form id="memberForm" class="member-form">
+    <input id="memberName" placeholder="Nombre completo" required>
+    <input id="memberRut" placeholder="RUT">
+    <input id="memberPhone" placeholder="Teléfono">
+    <input id="memberEmail" placeholder="Correo">
+    <button type="submit">Enviar solicitud por WhatsApp</button>
+  </form>
+</section>
+
+
+
+
+
+
+
+<section id="systemStatusSection" class="section system-status-section">
+  <div class="system-status-card">
+    <strong>Club Deportivo Ricardo Méndez</strong>
+    <span id="systemStatusText">Sitio oficial actualizado.</span>
+  </div>
+</section>
+
+</main>
+
+
+<script>window.CDRM_LOGO="logo_ricardo_mendez.png";</script>
+<script src="app.js?v=compacto-final-visual"></script>
+
+<div id="rmIaWidget" class="rm-ia-widget">
+  <button id="rmIaToggle" class="rm-ia-toggle" type="button">
+    <span>⚽</span>
+    <b>RM IA</b>
+  </button>
+  <div id="rmIaPanel" class="rm-ia-panel">
+    <div class="rm-ia-head">
+      <div class="rm-ia-avatar">RM</div>
+      <div>
+        <strong>RM IA</strong>
+        <small>Asistente del Club Ricardo Méndez</small>
+      </div>
+      <button id="rmIaClose" type="button">×</button>
+    </div>
+    <div id="rmIaMessages" class="rm-ia-messages">
+      <div class="rm-ia-msg bot">Hola 👋 Soy RM IA. Puedo ayudarte con próximo partido, noticias, fixture, historia, socios, resultados, tablas y auspiciadores.</div>
+    </div>
+    <div class="rm-ia-quick">
+      <button type="button" data-q="¿Cuándo juega Ricardo Méndez?">Próximo partido</button>
+      <button type="button" data-q="Muéstrame las últimas noticias">Noticias</button>
+      <button type="button" data-q="¿Cómo me hago socio?">Socios</button>
+    </div>
+    <form id="rmIaForm" class="rm-ia-form">
+      <input id="rmIaInput" placeholder="Escribe tu pregunta..." autocomplete="off">
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</div>
+
+
+<section id="historyPrincipalSection" class="section history-principal-section">
+  <div class="history-principal-card">
+    <div class="history-principal-text">
+      <span class="eyebrow">Historia del Club</span>
+      <h2>Club Deportivo Ricardo Méndez</h2>
+      <p id="historyPrincipalText">El Club Deportivo Ricardo Méndez fue fundado el 12 de agosto de 1932. Desde sus inicios ha sido una institución deportiva y social de San Carlos, formada por familias, jugadores, socios, dirigentes e hinchas que han mantenido viva su identidad y compromiso con el fútbol amateur.</p>
+    </div>
+    <div class="history-principal-media" id="historyPrincipalMedia"></div>
+  </div>
+</section>
+
+</body>
+</html>
